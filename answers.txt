@@ -1,0 +1,3 @@
+Q1: needs: test ensures the package only runs after both tests have completed successfully. If either test fails the package is skipped.
+Q2: Continuous Delivery automatically builds and tests code but requires manual approval before deployment. Continuous Deployment does the same however deployment occurs automatically if all required tests pass. 
+Q3: GitHub Actions is integrated into GitHub. Jenkins can be independently used by a company to provide greater control over CI/CD infrastructure and allows pipelines to run in a private network.
